@@ -1,1 +1,1 @@
-[View Live Portfolio] (https://nidhi-kumari-portfolio.vercel.app/)
+[View Live Portfolio] (https://nidhi-kumari-portfolio.vercel.app)
